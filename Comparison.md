@@ -6,7 +6,7 @@
 | Angular * | 🥉 366 | 82 | 🥉 895 | 292 | 381 |
 | Elm | 423 | 93 | 1290 | 🥉 283 | 381 |
 | SuperDry.js |  🥈 298 | 🥈 75 | 🥈 674 | 🥈 165 | 🥈 279 |
-| SuperDry.coffee | 🥇 158 | 🥇 73 | 🥇 435 | 🥇 160 | 🥇 243 |
+| SuperDry.coffee | 🥇 136 | 🥇 71 | 🥇 434 | 🥇 160 | 🥇 243 |
 
 * For Angular, it doesn’t count view layer in html, while the others contains elements in JavaScript.
 
